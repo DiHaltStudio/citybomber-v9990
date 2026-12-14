@@ -46,6 +46,17 @@ Cross five courses and reach the airport with the loot. Destroy coloured cars to
 
 The repository includes the Z80 source and asset script for the stand-alone P1 prototype. Run `make` to build its demonstration cartridge. The [build guide](docs/BUILDING.md) explains the tools and the extra inputs used by the full development build.
 
+### Repository layout
+
+| Path | Contents |
+| --- | --- |
+| [src/](src/) | Z80 source for the V9990 P1 demonstration |
+| [tools/](tools/) | Generator for the demonstration graphics |
+| [docs/BUILDING.md](docs/BUILDING.md) | Build commands, tools and inputs |
+| [docs/DESIGN.md](docs/DESIGN.md) | Display, memory, sound and startup architecture |
+| [docs/manual/](docs/manual/) | Illustrated English and Spanish manuals |
+| [docs/img/](docs/img/) | Screenshots from the MSX version |
+
 ## Credits and rights
 
 Konami created the original City Bomber in 1987. The MSX version is an unofficial homage by DiHalt Studio. City Bomber and its original artwork and audio belong to their respective rights holders.

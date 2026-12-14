@@ -42,6 +42,10 @@ On an MSX turbo R, the cartridge switches to R800 mode after loading the audio. 
 
 Cross five courses and reach the airport with the loot. Destroy coloured cars to collect wings, a faster engine, a bazooka or circular saws. Extra bazookas add fragments and widen the blast. Extra saws extend their running time. Watch the clock and pick your line through the traffic.
 
+## Source and build
+
+The repository includes the Z80 source and asset script for the stand-alone P1 prototype. Run `make` to build its demonstration cartridge. The [build guide](docs/BUILDING.md) explains the tools and the extra inputs used by the full development build.
+
 ## Credits and rights
 
 Konami created the original City Bomber in 1987. The MSX version is an unofficial homage by DiHalt Studio. City Bomber and its original artwork and audio belong to their respective rights holders.

@@ -1,0 +1,14 @@
+{
+  "cover": "docs/manual/source/cover.png",
+  "cover_shot": "docs/manual/source/title.png",
+  "title": "docs/manual/source/bank.png",
+  "montage": ["docs/manual/source/city.png", "docs/manual/source/grass.png", "docs/manual/source/ranch.png"],
+  "huds": [
+    {"name":"hud", "src":"docs/manual/source/shield.png", "box":[22,179,282,221], "labels":[[1,66,213],[2,143,213],[3,218,213],[4,268,213]]}
+  ],
+  "label": {
+    "lines":["MSX1 · 64 KiB RAM", "ASCII16 · 4 MiB · OPL4"],
+    "credit":"KONAMI 1987  ·  MSX PORT BY DIHALT STUDIO 2026",
+    "crop":[0,0,840,410], "fit":true, "accent":[232,65,41], "bg":[5,8,15]
+  }
+}

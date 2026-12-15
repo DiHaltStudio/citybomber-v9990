@@ -2,3 +2,11 @@
 /original/
 /release/*
 !/release/.gitkeep
+/v9990/build/
+/v9990/recursos/
+__pycache__/
+*.pyc
+docs/manual/*.aux
+docs/manual/*.log
+docs/manual/*.out
+docs/manual/*.synctex.gz

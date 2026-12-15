@@ -1,0 +1,17 @@
+% Facts about the game. Edit this file; manual.tex and the lang files read it.
+\newcommand{\gameTitle}{City Bomber}
+\newcommand{\originalPublisher}{Konami}
+\newcommand{\originalYear}{1987}
+\newcommand{\portAuthor}{DiHalt Studio}
+\newcommand{\portYear}{2026}
+\newcommand{\accentRGB}{156,42,26}      % accent colour of headings (R,G,B), taken from the cover
+\newcommand{\romFile}{citybomber.rom}
+\newcommand{\romKind}{4~MiB ASCII16 MegaROM}   % mapper and size
+\newcommand{\ramNeeded}{64~KiB}
+\newcommand{\portWork}{display engine, tools, title screen, cover conversion}  % what the port author did (EN)
+\newcommand{\portWorkES}{motor de v\'ideo, herramientas, pantalla de t\'itulo, conversi\'on de la portada}
+% The game is a cartridge (ROM): the manual ends with a printable cartridge label.
+% Games on disk (MSX-DOS, floppy, hard disk, SD; usually MSX2 / turbo R) have no
+% label: \cartridgefalse (new_manual.py --media disk writes it).
+\newif\ifcartridge
+\cartridgetrue
